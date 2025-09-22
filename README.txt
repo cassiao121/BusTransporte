@@ -1,6 +1,6 @@
 # React Component Export
 
-This ZIP file contains the exported React component from your Hatch canvas.
+This ZIP file contains the exported React.
 
 ## Files:
 - component.jsx: The main React component source code
@@ -28,13 +28,13 @@ function App() {
 }
 ```
 
-## Hatch Runtime Features:
-The exported component includes support for Hatch's `useStoredState` hook:
+## Runtime Features:
+The exported component includes support for hook:
 - `useStoredState(key, defaultValue)` - Persistent state storage using localStorage
 - Loads external files when served from a web server
 - Falls back to inline data for file:// URLs
 - State persists across browser sessions
 
-The `index.html` file provides a complete Hatch-compatible runtime environment that works both when served from a web server (using external files) and when opened directly as file:// URLs (using inline fallbacks).
+The `index.html` file provides a complete runtime environment that works both when served from a web server (using external files) and when opened directly as file:// URLs (using inline fallbacks).
 
 Generated on: 23/08/2025, 16:27:31
